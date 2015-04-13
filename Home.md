@@ -1,17 +1,17 @@
-#Welcome to the Hunters Of The Deep wiki!
+#Hunters Of The Deep wiki
 
 ##Current Controls:
 
-W: Move Up
+-W: Move Up
 
-S: Move Down
+-S: Move Down
 
-D: Move Right
+-D: Move Right
 
-A: Move Left
-
-
-Q: Stats Menu
+-A: Move Left
 
 
-ESC: Pause
+-Q: Stats Menu
+
+
+-ESC: Pause
