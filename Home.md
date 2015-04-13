@@ -4,8 +4,11 @@ Welcome to the wiki for Hunters Of The Deep.  I will spend some time on this eve
 ##Current Controls:
 ###Movement
 -W: Move Up
+
 -S: Move Down
+
 -D: Move Right
+
 -A: Move Left
 
 ###Combat
@@ -13,4 +16,5 @@ Welcome to the wiki for Hunters Of The Deep.  I will spend some time on this eve
 
 ###Menu
 -Q: Stats Menu
+
 -ESC: Pause
