@@ -3,24 +3,24 @@ Welcome to the wiki for Hunters Of The Deep.  I will spend some time on this eve
 
 ##Current Controls:
 ###Movement
-*-W: Move Up
+W: Move Up
 
-*-S: Move Down
+S: Move Down
 
-*-D: Move Right
+D: Move Right
 
-*-A: Move Left
+A: Move Left
 
 ###Combat
--LMB: Fire Main Weapon
+LMB: Fire Main Weapon
 
 ###UI
--Q: Stats Menu
+Q: Stats Menu
 
--~: Show FPS
+~: Show FPS
 
 ###Interaction
--E: Action Button
+E: Action Button
 
 ###Menu
--ESC: Pause
+ESC: Pause
