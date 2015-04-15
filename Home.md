@@ -14,7 +14,13 @@ Welcome to the wiki for Hunters Of The Deep.  I will spend some time on this eve
 ###Combat
 -LMB: Fire Main Weapon
 
-###Menu
+###UI
 -Q: Stats Menu
 
+-~: Show FPS
+
+###Interaction
+-E: Action Button
+
+###Menu
 -ESC: Pause
